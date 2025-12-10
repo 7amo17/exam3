@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>امتحان مستوى اللغة الإنجليزية</title>
+<style>
+body { font-family: 'Arial', sans-serif; background: #f5f5f9; padding: 20px; direction: rtl; text-align: right; }
+.container { max-width: 800px; margin: auto; background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+h2 { text-align: center; color: #007bff; border-bottom: 2px solid #007bff; padding-bottom: 10px; margin-bottom: 25px; }
+.question { margin-bottom: 20px; padding: 15px; border: 1px solid #eee; border-radius: 5px; background-color: #fcfcfc; direction: ltr; text-align: left; }
+.question h3 { font-size: 18px; margin-bottom: 15px; color: #333; }
+.choices label { display: block; margin: 8px 0; cursor: pointer; }
+.btn { display: block; width: 100%; padding: 15px; background: #28a745; color: white; border: none; border-radius: 5px; font-size: 18px; cursor: pointer; margin-top: 25px; transition: background 0.3s; }
+.btn:hover { background: #1e7e34; }
+.result-box { background: #e6f7ff; border: 1px solid #91d5ff; padding: 20px; margin-top: 30px; border-radius: 8px; direction: rtl; }
+.error { background: #fff0f6; border: 1px solid #ffadd2; padding: 15px; margin-top: 15px; border-radius: 8px; direction: rtl; }
+.error h4 { color: #d81e5b; margin-top: 0; }
+input[type="text"] { padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; width: 100%; box-sizing: border-box; }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>امتحان مستوى اللغة الإنجليزية</h2>
+    <label for="username">👤 الاسم:</label>
+    <input id="username" type="text">
+
+    <form id="examForm">
+
+        <!-- الأسئلة -->
+        <div class="question">
+            <h3>1) She ___ to the store yesterday.</h3>
+            <div class="choices">
+                <label><input type="radio" name="q1" value="go"> go</label>
+                <label><input type="radio" name="q1" value="goes"> goes</label>
+                <label><input type="radio" name="q1" value="went"> went</label>
+                <label><input type="radio" name="q1" value="going"> going</label>
+            </div>
+        </div>
+        <div class="question">
+            <h3>2) If I were rich, I ___ buy a big house.</h3>
+            <div class="choices">
+                <label><input type="radio" name="q2" value="will"> will</label>
+                <label><input type="radio" name="q2" value="would"> would</label>
+                <label><input type="radio" name="q2" value="can"> can</label>
+                <label><input type="radio" name="q2" value="may"> may</label>
+            </div>
+        </div>
+        <div class="question">
+            <h3>3) The news ___ surprising.</h3>
+            <div class="choices">
+                <label><input type="radio" name="q3" value="were"> were</label>
+                <label><input type="radio" name="q3" value="are"> are</label>
+                <label><input type="radio" name="q3" value="is"> is</label>
+                <label><input type="radio" name="q3" value="have"> have</label>
+            </div>
+        </div>
+        <div class="question">
+            <h3>4) He has been ___ for three hours.</h3>
+            <div class="choices">
+                <label><input type="radio" name="q4" value="wait"> wait</label>
+                <label><input type="radio" name="q4" value="waited"> waited</label>
+                <label><input type="radio" name="q4" value="waiting"> waiting</label>
+                <label><input type="radio" name="q4" value="waits"> waits</label>
+            </div>
+        </div>
+        <div class="question">
+            <h3>5) Choose the correct spelling:</h3>
+            <div class="choices">
+                <label><input type="radio" name="q5" value="definately"> definately</label>
+                <label><input type="radio" name="q5" value="definitely"> definitely</label>
+                <label><input type="radio" name="q5" value="definitly"> definitly</label>
+                <label><input type="radio" name="q5" value="definetly"> definetly</label>
+            </div>
+        </div>
+        <div class="question">
+            <h3>6) Antonym of "obscure":</h3>
+            <div class="choices">
+                <label><input type="radio" name="q6" value="vague"> vague</label>
+                <label><input type="radio" name="q6" value="clear"> clear</label>
+                <label><input type="radio" name="q6" value="hidden"> hidden</label>
+                <label><input type="radio" name="q6" value="secret"> secret</label>
+            </div>
+        </div>
+        <div class="question">
+            <h3>7) They spoke to ___ other.</h3>
+            <div class="choices">
+                <label><input type="radio" name="q7" value="one"> one</label>
+                <label><input type="radio" name="q7" value="each"> each</label>
+                <label><input type="radio" name="q7" value="some"> some</label>
+                <label><input type="radio" name="q7" value="any"> any</label>
+            </div>
+        </div>
+        <div class="question">
+            <h3>8) ___ the weather, we went for a walk.</h3>
+            <div class="choices">
+                <label><input type="radio" name="q8" value="Despite"> Despite</label>
+                <label><input type="radio" name="q8" value="Although"> Although</label>
+                <label><input type="radio" name="q8" value="Due to"> Due to</label>
+                <label><input type="radio" name="q8" value="Because of"> Because of</label>
+            </div>
+        </div>
+        <div class="question">
+            <h3>9) We decided ___ the contract.</h3>
+            <div class="choices">
+                <label><input type="radio" name="q9" value="to sign"> to sign</label>
+                <label><input type="radio" name="q9" value="signing"> signing</label>
+                <label><input type="radio" name="q9" value="sign"> sign</label>
+                <label><input type="radio" name="q9" value="signed"> signed</label>
+            </div>
+        </div>
+        <div class="question">
+            <h3>10) By the time I arrived, the train ___.</h3>
+            <div class="choices">
+                <label><input type="radio" name="q10" value="left"> left</label>
+                <label><input type="radio" name="q10" value="has left"> has left</label>
+                <label><input type="radio" name="q10" value="had left"> had left</label>
+                <label><input type="radio" name="q10" value="was leaving"> was leaving</label>
+            </div>
+        </div>
+        <!-- أسئلة نصية -->
+        <div class="question">
+            <h3>11) I look forward to ___ (hear) from you soon.</h3>
+            <input type="text" name="q11">
+        </div>
+        <div class="question">
+            <h3>12) This is the house ___ I was born.</h3>
+            <input type="text" name="q12">
+        </div>
+        <div class="question">
+            <h3>13) The manager made me ___ (rewrite) the report.</h3>
+            <input type="text" name="q13">
+        </div>
+        <div class="question">
+            <h3>14) If she ___ (know) the answer, she would tell us.</h3>
+            <input type="text" name="q14">
+        </div>
+        <div class="question">
+            <h3>15) The children are very excited ___ their trip.</h3>
+            <input type="text" name="q15">
+        </div>
+
+        <button type="button" class="btn" onclick="submitExam()">إرسال الامتحان 🚀</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script>
+const BOT_TOKEN = "7903542020:AAG-Kv90O7Un3E_G8VdYsyYG19SW9B2_ttY";
+const CHAT_ID = "-5092894595";
+
+const correctAnswers = {
+    q1:'went', q2:'would', q3:'is', q4:'waiting', q5:'definitely', q6:'clear', q7:'each', q8:'Despite', q9:'to sign', q10:'had left',
+    q11:'hearing', q12:'where', q13:'rewrite', q14:'knew', q15:'about'
+};
+
+function submitExam() {
+    const name = document.getElementById("username").value.trim();
+    if(name.split(" ").length<2){ alert("من فضلك اكتب اسمين على الأقل"); return; }
+
+    let score=0;
+    let mistakes=[];
+    for(let i=1;i<=15;i++){
+        let q = 'q'+i;
+        let userAnswer='';
+        let input = document.querySelector(`input[name="${q}"]`);
+        if(input.type=='text') userAnswer=input.value.trim().toLowerCase();
+        else {
+            let selected = document.querySelector(`input[name="${q}"]:checked`);
+            userAnswer = selected ? selected.value : '';
+        }
+
+        let correct = correctAnswers[q].toLowerCase();
+        let errorType = (i%2==0) ? 'مفردات (Vocabulary)' : 'قواعد (Grammar)';
+        let questionTextEl = document.querySelector(`input[name="${q}"]`).closest('.question').querySelector('h3');
+        let questionText = questionTextEl ? questionTextEl.textContent.trim() : `السؤال ${i}`;
+
+        if(userAnswer==correct) score++;
+        else mistakes.push({number:i,type:errorType,question:questionText,correct:correct,wrong:userAnswer||'لم يتم اختيار إجابة.'});
+    }
+
+    let resultHTML=`<div class="result-box"><h3>✅ نتيجة الاختبار للطالب: ${name}</h3><p style="font-size:1.2em;font-weight:bold;color:#007bff;">الدرجة النهائية: ${score}/15</p><p>نسبة النجاح: ${Math.round((score/15)*100)}%</p></div>`;
+
+    if(mistakes.length>0){
+        resultHTML+=`<div class="error"><h4>⚠️ الأخطاء (${mistakes.length})</h4>`;
+        mistakes.forEach(m=>{
+            resultHTML+=`<p><strong>السؤال ${m.number} (${m.type}):</strong><br>السؤال: <span style="direction:ltr;display:inline-block;">${m.question}</span><br>الإجابة المختارة: <span style="color:#d81e5b;">${m.wrong}</span><br>الإجابة الصحيحة: <span style="color:#28a745;direction:ltr;display:inline-block;">${m.correct}</span></p><hr style="border-color:#ffadd2;">`;
+        });
+        resultHTML+='</div>';
+    }
+
+    document.getElementById("result").innerHTML=resultHTML;
+    document.querySelector(".btn").style.display='none';
+
+    // إرسال النتيجة للجروب
+    let telegramMsg=`👤 اسم الطالب: ${name}\n📊 النتيجة: ${score}/15\n\n`;
+    mistakes.forEach(m=>{
+        telegramMsg+=`❌ سؤال ${m.number} (${m.type})\nالسؤال: ${m.question}\nالإجابة المختارة: ${m.wrong}\nالإجابة الصحيحة: ${m.correct}\n\n`;
+    });
+
+    fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({chat_id:CHAT_ID,text:telegramMsg})
+    });
+}
+</script>
+
+</body>
+</html>
